@@ -1,0 +1,7 @@
+1) install dev c++ form source force
+2) in the tool>compior option> setting> code generation> set language standard iso c++ 11 or gnu c++ 11 to run cpp properly.
+default could be for c language files i.e. .c fomat files
+3) do f12 inside to rebuilt all files completely if issue persist.
+4) set compiler to 32x or 64x as per your OS. and rebuild with f12 to make files work wisely
+5) my advice remove .o files and Makefile.win and rebuild with f12 inside the app, donot touch data files .txt, .cpp files and .h files.
+6) if defender disturbs you, just turn off wifi before pressing Run, as smart scan may disturb as the program is not liscensed lol. But its my program so do give me credit. @krishna_subedi IG: Krishna.subedi.01 

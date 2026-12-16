@@ -1,0 +1,7 @@
+Modern Operating Systems|A. Tanenbaum|3|4th|BIT
+Advanced Accounting|S. N. Maheshwari|5|2nd|BBS
+Marketing 4.0|Philip Kotler|2|1st|BBA
+Concepts of Physics|H. C. Verma|6|--|+2 SCI
+Food Production Operations|Parvinder Bali|4|--|+2 HM
+Clean Code|Robert C. Martin|2|--|BIT
+Nepali Grammar|Dr. Bandhu|8|--|+2 SCI

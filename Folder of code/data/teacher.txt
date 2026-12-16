@@ -1,0 +1,71 @@
+KNA/T/001|Ram Pun|BBS|M|+977-9867676756|Kawasoti-09,Nawalpur|2045|1|22
+KNA/T/002|Bishnu Prasad Gautam|BIT|M|+977-9846123457|Kawasoti-04,Nawalpur|2041|3|14
+KNA/T/003|Anita Subedi|BBS|F|+977-9856034218|Gaindakot-07,Nawalpur|2048|7|2
+KNA/T/004|Dipak Thapa Magar|BIT|M|+977-9867345129|Bardaghat-02,Nawalpur|2050|11|25
+KNA/T/005|Sunita Adhikari|BBA|F|+977-9846278341|Kawasoti-11,Nawalpur|2046|5|9
+KNA/T/006|Rajan Khanal|+2 SCI|M|+977-9806541273|Devchuli-05,Nawalpur|2043|9|18
+KNA/T/007|Kabita Paudel|+2 HM|F|+977-9867123490|Madhyabindu-03,Nawalpur|2052|2|30
+KNA/T/008|Hari Bahadur Gurung|BBS|M|+977-9856127834|Pokhara-16,Kaski|2038|12|5
+KNA/T/009|Manju Pokharel|BIT|F|+977-9846390512|Kawasoti-09,Nawalpur|2051|4|21
+KNA/T/010|Suresh Karki|BBA|M|+977-9867452086|Lekhnath-08,Kaski|2044|8|12
+KNA/T/011|Radha Neupane|+2 SCI|F|+977-9806218745|Gaindakot-02,Nawalpur|2047|6|27
+KNA/T/012|Naresh Bhandari|BIT|M|+977-9846705391|Vyas-06,Tanahun|2049|10|3
+KNA/T/013|Gita Regmi|+2 HM|F|+977-9856341098|Bandipur-04,Tanahun|2045|1|16
+KNA/T/014|Krishna Prasad Dhakal|BBS|M|+977-9867890123|Kawasoti-12,Nawalpur|2040|7|8
+KNA/T/015|Sarita Rana Magar|BBA|F|+977-9846512367|Bardaghat-09,Nawalpur|2053|3|19
+KNA/T/016|Prakash Bista|BIT|M|+977-9806457812|Putalibazar-03,Syangja|2046|11|29
+KNA/T/017|Laxmi Bhusal|BBS|F|+977-9867234501|Gaindakot-05,Nawalpur|2042|9|6
+KNA/T/018|Min Bahadur Pariyar|+2 SCI|M|+977-9856619034|Arjunchaupari-02,Syangja|2039|4|23
+KNA/T/019|Binita Ghimire|BIT|F|+977-9846983120|Devchuli-08,Nawalpur|2054|12|11
+KNA/T/020|Tek Bahadur Shrestha|BBA|M|+977-9867561248|Waling-05,Syangja|2037|2|4
+KNA/T/021|Shanti Acharya|+2 HM|F|+977-9806893415|Kawasoti-01,Nawalpur|2048|8|15
+KNA/T/022|Ganesh Baral|BIT|M|+977-9846127698|Damauli-07,Tanahun|2051|5|28
+KNA/T/023|Parbati Sapkota|BBS|F|+977-9856278305|Gorkha-10,Gorkha|2044|10|20
+KNA/T/024|Ramesh Kc|+2 SCI|M|+977-9867904562|Madhyabindu-06,Nawalpur|2041|6|13
+KNA/T/025|Durga Devi Poudel|BBA|F|+977-9846830917|Bardaghat-04,Nawalpur|2049|1|7
+KNA/T/026|Bikash Lamichhane|BIT|M|+977-9806312459|Gaindakot-10,Nawalpur|2055|9|24
+KNA/T/027|Mina Kumari Tamang|BBS|F|+977-9856745123|Chitwan-05,Bharatpur|2047|3|31
+KNA/T/028|Yogendra Aryal|+2 SCI|M|+977-9867018376|Kawasoti-07,Nawalpur|2036|11|10
+KNA/T/029|Sabina Chaudhary|+2 HM|F|+977-9846675204|Hupsekot-03,Nawalpur|2052|7|17
+KNA/T/030|Narayan Prasad Timilsina|BBA|M|+977-9856392741|Kawasoti-02,Nawalpur|2040|12|2
+KNA/T/031|Rekha Sharma Oli|BIT|F|+977-9867246380|Pokhara-12,Kaski|2050|4|9
+KNA/T/032|Utsav Subedi|BIT|M|+977-9842359835|Kawasoti-6,Nawalpur|2056|3|6
+KNA/T/033|Roshan Pun|+2 SCI|M|+977-9801985131|Devchuli-9,Nawalpur|2031|9|25
+KNA/T/034|Rita Subedi|BBA|F|+977-9861107051|Gaindakot-5,Nawalpur|2050|12|22
+KNA/T/035|Dikshya Adhikari|BBS|F|+977-9808819739|Bardaghat-1,Nawalpur|2034|4|10
+KNA/T/036|Niraj Gurung|+2 SCI|M|+977-9861317208|Kawasoti-6,Nawalpur|2044|6|19
+KNA/T/037|Manju Pariyar|+2 SCI|F|+977-9847450396|Damauli-2,Tanahun|2032|1|12
+KNA/T/038|Abhishek Subedi|+2 HM|M|+977-9809955156|Madhyabindu-4,Nawalpur|2055|1|10
+KNA/T/039|Kamal Baral|BBS|M|+977-9803613424|Madhyabindu-12,Nawalpur|2034|6|26
+KNA/T/040|Nishan Rana|+2 HM|M|+977-9804101596|Madhyabindu-9,Nawalpur|2042|7|4
+KNA/T/041|Roshani Sharma|+2 SCI|F|+977-9840364179|Gaindakot-7,Nawalpur|2040|3|3
+KNA/T/042|Rohit Lamichhane|BIT|M|+977-9808730690|Hupsekot-6,Nawalpur|2039|4|16
+KNA/T/043|Kabita Ghimire|+2 HM|F|+977-9802070055|Kawasoti-10,Nawalpur|2043|10|5
+KNA/T/044|Samjhana Rana|BIT|F|+977-9804116363|Hupsekot-10,Nawalpur|2037|4|28
+KNA/T/045|Suresh Timilsina|BIT|M|+977-9840550159|Devchuli-8,Nawalpur|2036|7|3
+KNA/T/046|Umesh Bhattarai|BBS|M|+977-9804196137|Butwal-3,Rupandehi|2041|3|2
+KNA/T/047|Sandesh Kc|BIT|M|+977-9860657803|Butwal-12,Rupandehi|2033|1|17
+KNA/T/048|Nabin Acharya|+2 HM|M|+977-9846075538|Gaindakot-6,Nawalpur|2049|9|15
+KNA/T/049|Sita Shrestha|+2 SCI|F|+977-9800841228|Bardaghat-10,Nawalpur|2037|4|13
+KNA/T/050|Sabina Bhandari|BIT|F|+977-9867773884|Gaindakot-12,Nawalpur|2031|3|25
+KNA/T/051|Prem Poudel|BBS|M|+977-9805452190|Bharatpur-10,Chitwan|2058|4|24
+KNA/T/052|Dinesh Bhandari|BIT|M|+977-9841179322|Kawasoti-9,Nawalpur|2030|8|22
+KNA/T/053|Gaurav Ghimire|+2 SCI|M|+977-9866953300|Lekhnath-4,Kaski|2057|9|14
+KNA/T/054|Gita Bhusal|+2 SCI|F|+977-9865499296|Madhyabindu-4,Nawalpur|2043|11|22
+KNA/T/055|Suresh Bhandari|+2 SCI|M|+977-9809869582|Pokhara-10,Kaski|2046|6|16
+KNA/T/056|Shanti Acharya|+2 HM|F|+977-9861859260|Bharatpur-10,Chitwan|2052|6|11
+KNA/T/057|Anil Pokharel|BBA|M|+977-9801473868|Kawasoti-6,Nawalpur|2044|6|12
+KNA/T/058|Gita Shrestha|+2 HM|F|+977-9808455205|Kawasoti-2,Nawalpur|2034|8|10
+KNA/T/059|Sagar Acharya|BBA|M|+977-9844099735|Hupsekot-11,Nawalpur|2030|12|27
+KNA/T/060|Anil Lamichhane|BIT|M|+977-9862647334|Hupsekot-4,Nawalpur|2041|2|13
+KNA/T/061|Alisha Bhattarai|+2 HM|F|+977-9863922636|Kawasoti-6,Nawalpur|2053|1|28
+KNA/T/062|Mina Baral|BBS|F|+977-9844828084|Kawasoti-4,Nawalpur|2050|9|7
+KNA/T/063|Umesh Bhusal|+2 SCI|M|+977-9807719396|Gaindakot-7,Nawalpur|2044|7|12
+KNA/T/064|Sumit Poudel|BBS|M|+977-9800602527|Gaindakot-9,Nawalpur|2057|3|19
+KNA/T/065|Sneha Pun|+2 SCI|F|+977-9844512137|Pokhara-10,Kaski|2053|12|2
+KNA/T/066|Anita Poudel|+2 HM|F|+977-9808807460|Kawasoti-1,Nawalpur|2046|2|22
+KNA/T/067|Sunita Thapa|+2 SCI|F|+977-9842832670|Pokhara-8,Kaski|2057|5|24
+KNA/T/068|Anita Poudel|+2 HM|F|+977-9840809327|Devchuli-7,Nawalpur|2038|6|25
+KNA/T/069|Binod Nepali|BBA|M|+977-9864597905|Pokhara-6,Kaski|2039|3|7
+KNA/T/070|Umesh Gurung|BBS|M|+977-9802460666|Lekhnath-6,Kaski|2052|2|20
+KNA/T/071|Muna Rana|BBS|F|+977-9804968550|Pokhara-6,Kaski|2036|12|13
