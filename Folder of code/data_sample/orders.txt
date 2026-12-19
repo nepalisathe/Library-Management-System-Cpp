@@ -1,0 +1,4 @@
+Modern Operating Systems|A. Tanenbaum|3|4th|BIT
+Advanced Accounting|S. N. Maheshwari|5|2nd|BBS
+Concepts of Physics|H. C. Verma|6|--|+2 SCI
+Marketing 4.0|Philip Kotler|2|1st|BBA
