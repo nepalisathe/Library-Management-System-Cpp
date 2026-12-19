@@ -63,12 +63,6 @@ intro_page() - Welcome Page
  ![welcome](screenshots/welcome_menu.png)
 unlocked_menu_page() - Main Menu
  ![main_menu](screenshots/main_menu.png)
-menu_1_student_menu()
- ![student](screenshots/stu_menu.png)
-menu_2_book_list_menu()
- ![books](screenshots/bk_menu.png)
-menu_3_issue_return_menu()
- ![issue](screenshots/issue_return.png)
 
 ## Project Structure
 
