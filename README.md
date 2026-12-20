@@ -59,7 +59,7 @@ lms.exe
 
 ## Screenshots
 View of Files in folder (to help setup by all)
- ![folder_view](screenshots/Folder_view.png)
+ ![folder_view](screenshots/Folder_view.jpeg)
 intro_page() - Welcome Page
  ![welcome](screenshots/welcome_menu.png)
 unlocked_menu_page() - Main Menu
