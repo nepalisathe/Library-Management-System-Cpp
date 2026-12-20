@@ -58,14 +58,15 @@ lms.exe
 6. The program creates a `data` folder next to the `.exe` on first run. The real data is not part of this repository, so add students, teachers and books from the menus.
 
 ## Screenshots
-
+View of Files in folder (to help setup by all)
+ ![folder_view](screenshots/Folder_view.png)
 intro_page() - Welcome Page
  ![welcome](screenshots/welcome_menu.png)
 unlocked_menu_page() - Main Menu
  ![main_menu](screenshots/main_menu.png)
 
- ## INFOGRAPHICS SUMMARY
- ![main_menu](screenshots/Infographic.png)
+ ## INFOGRAPHIC SUMMARY
+ ![infographic](screenshots/Infographic.png)
 
 ## Project Structure
 
