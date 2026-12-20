@@ -1,6 +1,3 @@
-KNA/T/001|Nabin Pandey|BIT|M|+977-9810000018|Kawasoti-05,Nawalpur|1981|9|16
-KNA/T/002|Rima Pandey|BIT|F|+977-9810000031|Kawasoti-01,Nawalpur|1975|5|16
-KNA/T/003|Prakash Thapa|BBS|M|+977-9810000044|Narayangarh-06,Chitwan|1986|8|26
-KNA/T/004|Puja Poudel|BBA|F|+977-9810000057|Gaindakot-03,Nawalpur|1977|4|4
-KNA/T/005|Rohan Bhandari|+2 SCI|M|+977-9810000070|Kawasoti-05,Nawalpur|1985|4|16
-KNA/T/006|Bimala Rana|+2 HM|F|+977-9810000083|Kawasoti-01,Nawalpur|1990|11|12
+KNA/T/001|Fifteen Books|BIT|M|+977-9810000001|Kawasoti-01,Nawalpur|1980|1|1
+KNA/T/002|Teacher Overdue|BBS|F|+977-9810000002|Kawasoti-02,Nawalpur|1985|2|2
+KNA/T/003|Teacher Free|BBA|M|+977-9810000003|Kawasoti-03,Nawalpur|1990|3|3

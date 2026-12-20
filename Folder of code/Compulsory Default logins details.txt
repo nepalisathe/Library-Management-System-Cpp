@@ -1,0 +1,4 @@
+you won't be able to run this program without this pw, it is hardcoded in code.
+default pin 1234
+default pass #@12abABkna
+default user #@12abABkna
