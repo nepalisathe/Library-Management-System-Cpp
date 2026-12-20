@@ -64,6 +64,9 @@ intro_page() - Welcome Page
 unlocked_menu_page() - Main Menu
  ![main_menu](screenshots/main_menu.png)
 
+ ## INFOGRAPHICS SUMMARY
+ ![main_menu](screenshots/Infographic.png)
+
 ## Project Structure
 
 ```
